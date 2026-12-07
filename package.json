@@ -13,7 +13,7 @@
   "dependencies": {
     "@nestjs/common": "^6.3.1",
     "@nestjs/core": "^6.3.1",
-    "@nestjs/microservices": "^6.3.1",
+    "@nestjs/microservices": "^11.2.5",
     "@nestjs/platform-express": "^6.3.1",
     "@nestjs/testing": "^6.3.1",
     "@nestjs/websockets": "^6.3.1",
