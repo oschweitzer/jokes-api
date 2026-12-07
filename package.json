@@ -11,13 +11,13 @@
     "serve": "nodemon -e ts --watch src --exec \"npm run build && npm run start\" "
   },
   "dependencies": {
-    "@nestjs/common": "^6.3.1",
+    "@nestjs/common": "^12.6.3",
     "@nestjs/core": "^6.3.1",
     "@nestjs/microservices": "^6.3.1",
     "@nestjs/platform-express": "^6.3.1",
     "@nestjs/testing": "^6.3.1",
     "@nestjs/websockets": "^6.3.1",
-    "axios": "^0.21.2",
+    "axios": "^1.22.0",
     "reflect-metadata": "^0.1.13",
     "request": "^2.88.0",
     "request-promise-native": "^1.0.7",
